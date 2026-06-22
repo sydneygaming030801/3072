@@ -1,1 +1,5 @@
+git add ads.txt
+git commit -m "Add ads.txt to root"
+git push origin main
+
 google.com, pub-6085947683740493, DIRECT, f08c47fec0942fa0
